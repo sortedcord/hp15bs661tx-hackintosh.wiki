@@ -15,3 +15,9 @@ That being said, there are many other reasons why one would want to install macO
 - Gaming (Using the same device for Windows, Mac OSX and Linux)
 - Developing apps for iOS and Mac or making existing applications cross-compatible
 - Just for Aesthetics (Gotta be honest, Mac OS does look good)
+
+## Anti-Perfect
+
+Another thing that you have to keep in mind is that generally hackintoshes are far from perfect. One might still get kernel panics, hardware failure, dips in performance, etc. However Open core is still in development and is being constantly being worked upon and for most cases it works just great despite being in a BETA stage.
+
+Especially on this device stuff such as bluetooth and wifi would not work with the WLAN that the manufacturer ships it with. You will not get the desired battery life in macOS either because it drains at a much more faster rate.
